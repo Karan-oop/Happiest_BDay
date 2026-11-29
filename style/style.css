@@ -3,7 +3,7 @@ html {
 }
 
 :root {
-  --page-background: #fff;
+  --page-background: #EFC8C8  ;
   --text-color: #202020;
   --accent-color: #03c160;
   --accent-contrast: #fff;
@@ -15,7 +15,7 @@ html[data-theme='warm'] {
   --page-background: #fff8f1;
   --text-color: #4d2c2c;
   --accent-color: #d85d73;
-  --idea-highlight: #c06c84;
+  --idea-highlight: #1b0309;
   --wish-color: #d15a7c;
 }
 
@@ -87,7 +87,7 @@ canvas {
 }
 
 .two {
-  font-size: 1.2rem;
+  font-size: 2.5rem;
   font-weight: lighter;
 }
 
