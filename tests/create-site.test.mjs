@@ -87,5 +87,5 @@ test('serves a generated distribution on localhost only', async (context) => {
     }).on('error', reject)
   })
 
-  assert.ok(body.includes('<title>生日快乐!!! :)</title>'))
+  assert.equal(body, await readFile(path.join(outputDirectory, 'dist', 'index.html'), 'utf8'))
 })
